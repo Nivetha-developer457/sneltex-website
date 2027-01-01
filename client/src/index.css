@@ -1,0 +1,89 @@
+:root {
+  --green-dark: #14532D;
+  --green: #2F855A;
+  --green-light: #F0F7F2;
+  --gold: #C9A227;
+  --white: #FFFFFF;
+  --text: #1F2937;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--white);
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 24px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+
+  .hero,
+  .categories,
+  .why,
+  .about,
+  .products,
+  .contact {
+    padding: 48px 24px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .cards,
+  .why-grid,
+  .about-grid,
+  .contact-grid {
+    flex-direction: column;
+  }
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--gold);
+  margin-top: 10px;
+}
+
+.card,
+.product-card,
+.about-box {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover,
+.product-card:hover,
+.about-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.btn,
+.contact-form button {
+  border-radius: 4px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}

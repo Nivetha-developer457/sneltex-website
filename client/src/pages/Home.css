@@ -1,0 +1,91 @@
+.hero {
+  padding: 120px 48px;
+  background: var(--green-light);
+}
+
+.tag {
+  color: var(--green);
+  font-size: 14px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  color: var(--green-dark);
+  margin-bottom: 20px;
+}
+
+.intro {
+  max-width: 500px;
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: var(--green-dark);
+  color: var(--white);
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: var(--gold);
+  color: var(--text);
+}
+.categories {
+  padding: 80px 48px;
+}
+
+.categories h2 {
+  font-size: 36px;
+  color: var(--green-dark);
+  margin-bottom: 32px;
+}
+
+.cards {
+  display: flex;
+  gap: 24px;
+}
+
+.card {
+  flex: 1;
+  padding: 32px;
+  border: 1px solid var(--green);
+  border-top: 4px solid var(--gold);
+}
+
+.card h3 {
+  color: var(--green-dark);
+  margin-bottom: 12px;
+}
+
+.why {
+  padding: 80px 48px;
+  background: var(--green-dark);
+}
+
+.why h2 {
+  font-size: 36px;
+  color: var(--white);
+  margin-bottom: 32px;
+}
+
+.why-grid {
+  display: flex;
+  gap: 24px;
+}
+
+.why-item {
+  flex: 1;
+  padding: 32px;
+  border: 1px solid var(--green);
+  border-top: 4px solid var(--gold);
+  color: var(--white);
+}
+
+.why-item h3 {
+  color: var(--gold);
+  margin-bottom: 12px;
+}

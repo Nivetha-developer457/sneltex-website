@@ -1,0 +1,27 @@
+footer {
+  padding: 48px;
+  background: var(--green-dark);
+  color: var(--white);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+footer h3 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.footer-contact p {
+  margin-bottom: 6px;
+}
+
+.copy {
+  width: 100%;
+  padding-top: 24px;
+  border-top: 1px solid var(--green);
+  font-size: 14px;
+}
