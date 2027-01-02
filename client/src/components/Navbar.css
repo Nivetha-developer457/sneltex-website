@@ -1,18 +1,6 @@
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 16px 48px;
-  background: var(--green-dark);
-}
-
-nav a {
-  color: var(--white);
-  text-decoration: none;
-  margin-left: 28px;
-  font-size: 16px;
-}
-
-nav a:hover {
-  color: var(--gold);
-}
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 16px 8%; background: var(--white); }
+nav a { text-decoration: none; color: var(--text); font-size: 14px; }
+nav .logo { font-size: 24px; font-weight: 600; color: var(--green-dark); }
+.links { display: flex; gap: 32px; }
+.links a.active::before { content: '• '; color: var(--green); }
+nav .nav-btn { padding: 8px 20px; border: 1px solid var(--green-dark); border-radius: 30px; }

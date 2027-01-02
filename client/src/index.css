@@ -1,89 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Jost:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,800;1,500&display=swap');
+
 :root {
-  --green-dark: #14532D;
-  --green: #2F855A;
-  --green-light: #F0F7F2;
-  --gold: #C9A227;
-  --white: #FFFFFF;
-  --text: #1F2937;
+  --green-dark: #14532D; --green: #2F855A; --green-light: #F0F7F2;
+  --gold: #C9A227; --white: #FFFFFF; --text: #1F2937;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Jost', sans-serif; font-size: 17px; color: var(--text); }
+h1, h2, h3, footer h3 { font-family: 'Playfair Display', serif; }
+body .serif { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 500; color: var(--green); }
+input, textarea, button { font-family: inherit; }
+.cta { text-transform: uppercase; letter-spacing: 2px; font-size: 13px; }
+
+/* top bar only: SNELTEX and the menu */
+nav { position: sticky; top: 0; z-index: 10; }
+body nav .logo { font-family: 'Cinzel', serif; font-size: 34px; font-weight: 800; color: #14532D; }
+body nav .logo span { color: #9A7B16; }
+body nav .links a, body nav .nav-btn { font-family: 'Cinzel', serif; font-size: 15px; font-weight: 800; letter-spacing: 1px; }
+body nav .links a {
+  background: linear-gradient(90deg, #14532D 50%, #9A7B16 50%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* green cover on hover */
+body .label, body .product-card, body .about-box { position: relative; isolation: isolate; overflow: hidden; transition: color 0.4s; }
+body .label::after, body .product-card::after, body .about-box::after {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: var(--green-dark); transform: translateY(101%); transition: transform 0.4s;
 }
+body .label:hover::after, body .product-card:hover::after, body .about-box:hover::after { transform: translateY(0); }
+body .label:hover, body .product-card:hover, body .about-box:hover, body .about-box:hover h3 { color: var(--white); }
 
+/* needle cursor */
 body {
-  font-family: Arial, sans-serif;
-  color: var(--text);
-  background: var(--white);
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M2 2L27 23Q31 29 29 30Q27 32 22 27Z' fill='%2314532D' stroke='white'/%3E%3C/svg%3E") 2 2, auto;
 }
+a, button { cursor: pointer; }
 
+/* phone screens */
 @media (max-width: 768px) {
-  nav {
-    flex-direction: column;
-    gap: 12px;
-    padding: 16px 24px;
-  }
-
-  nav a {
-    margin: 0 10px;
-  }
-
-  .hero,
-  .categories,
-  .why,
-  .about,
-  .products,
-  .contact {
-    padding: 48px 24px;
-  }
-
-  .hero h1 {
-    font-size: 36px;
-  }
-
-  .cards,
-  .why-grid,
-  .about-grid,
-  .contact-grid {
-    flex-direction: column;
-  }
+  .about, .products, .contact, .process { padding: 48px 24px; }
+  .about-grid, .contact-grid { flex-direction: column; }
 }
-
-nav {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+/* stylish menu */
+body nav {
+  padding: 16px 5%;
+  background: linear-gradient(90deg, #0d3b20, #1b6b3c);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
 }
-
-h2::after {
+body nav::after {
   content: '';
-  display: block;
-  width: 60px;
-  height: 3px;
-  background: var(--gold);
-  margin-top: 10px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 5px;
+  border-bottom: 2px dashed #C9A227;
 }
+body nav .logo { color: #FFFFFF; letter-spacing: 3px; }
+body nav .logo span { color: #E6C65C; }
 
-.card,
-.product-card,
-.about-box {
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+body nav .links {
+  gap: 4px;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.08);
+}
+body nav .links a {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 50px;
+  background: none;
+  color: #FFFFFF;
+  transition: background 0.3s, color 0.3s, transform 0.3s;
+}
+body nav .links a:hover { background: rgba(255, 255, 255, 0.2); transform: translateY(-3px); }
+body nav .links a.active { background: #E6C65C; color: #14532D; }
+
+body nav .nav-btn {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 50px;
+  background: #E6C65C;
+  color: #14532D;
   transition: transform 0.3s, box-shadow 0.3s;
 }
+body nav .nav-btn:hover { transform: scale(1.08); box-shadow: 0 0 20px rgba(230, 198, 92, 0.8); }
 
-.card:hover,
-.product-card:hover,
-.about-box:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
-}
-
-.btn,
-.contact-form button {
-  border-radius: 4px;
-  font-weight: 600;
-  letter-spacing: 1px;
+@media (max-width: 768px) {
+  body nav .links a { padding: 8px 10px; font-size: 12px; }
 }

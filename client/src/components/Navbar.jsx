@@ -1,16 +1,17 @@
-import { Link } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
 import './Navbar.css'
 
 function Navbar() {
   return (
     <nav>
-      <div className="logo">SNELTEX</div>
+      <Link to="/" className="logo">SNEL<span>TEX</span></Link>
       <div className="links">
-        <Link to="/">Home</Link>
-        <Link to="/about">About</Link>
-        <Link to="/products">Products</Link>
-        <Link to="/contact">Contact</Link>
+        <NavLink to="/">Home</NavLink>
+        <NavLink to="/about">About Us</NavLink>
+        <NavLink to="/products">Products</NavLink>
+        <NavLink to="/contact">Contact</NavLink>
       </div>
+      <Link to="/contact" className="nav-btn">LET’S TALK</Link>
     </nav>
   )
 }

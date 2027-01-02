@@ -1,27 +1,13 @@
 footer {
-  padding: 48px;
+  margin: 24px;
+  padding: 56px 6% 32px;
+  border-radius: 24px;
   background: var(--green-dark);
   color: var(--white);
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 24px;
 }
-
-footer h3 {
-  font-size: 22px;
-  letter-spacing: 2px;
-  color: var(--gold);
-  margin-bottom: 8px;
-}
-
-.footer-contact p {
-  margin-bottom: 6px;
-}
-
-.copy {
-  width: 100%;
-  padding-top: 24px;
-  border-top: 1px solid var(--green);
-  font-size: 14px;
-}
+.footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; }
+footer h3 { font-size: 28px; margin-bottom: 8px; }
+footer h4 { margin-bottom: 12px; }
+footer a { display: block; margin-bottom: 8px; color: #cfe8d8; text-decoration: none; }
+footer a:hover { color: var(--white); text-decoration: underline; }
+.copy { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--green); font-size: 13px; text-align: center; }
